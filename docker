@@ -1,8 +1,0 @@
-docker stop and docker rm removed any old container with the same name.
-
-docker run -d --name my-python-container -p 5000:5000 my-python-app3:latest started the app in the background.
-docker ps confirmed it was running.
-
-Yes, the quickest shortcut is to skip Docker and run the app directly on your PC. Open Command Prompt in the folder with app.py:
-pip install flask
-python app.py
